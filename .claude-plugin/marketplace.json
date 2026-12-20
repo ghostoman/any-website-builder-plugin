@@ -1,0 +1,14 @@
+{
+  "name": "any-website-builder",
+  "owner": { "name": "Serhii Dovhyi", "url": "https://anywebsitebuilder.app" },
+  "metadata": { "description": "Any Website Builder for Claude and Claude Code" },
+  "plugins": [
+    {
+      "name": "any-website-builder",
+      "source": "./",
+      "description": "Build, preview, edit and publish responsive websites from a short brief.",
+      "category": "design",
+      "homepage": "https://anywebsitebuilder.app/connect"
+    }
+  ]
+}

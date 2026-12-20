@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "any-website-builder": {
+      "type": "http",
+      "url": "https://anywebsitebuilder.app/mcp"
+    }
+  }
+}
