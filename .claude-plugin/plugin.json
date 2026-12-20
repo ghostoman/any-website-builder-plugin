@@ -1,10 +1,23 @@
 {
-  "name": "any-website-builder",
-  "version": "1.0.0",
-  "description": "Build, preview, edit and publish complete responsive websites from a short brief. Adds the Any Website Builder MCP server and skills that use it whenever you ask for a website, landing page, portfolio or online store.",
-  "author": { "name": "Serhii Dovhyi", "url": "https://anywebsitebuilder.app" },
-  "homepage": "https://anywebsitebuilder.app/connect",
-  "repository": "https://github.com/ghostoman/any-website-builder-plugin",
-  "license": "MIT",
-  "keywords": ["website", "website builder", "landing page", "portfolio", "online store", "web design", "mcp"]
+    "name":  "any-website-builder",
+    "version":  "1.0.0",
+    "description":  "Build, preview, edit and publish complete responsive websites from a short brief. Adds the Any Website Builder MCP server and skills that use it whenever you ask for a website, landing page, portfolio or online store.",
+    "author":  {
+                   "name":  "Serhii Dovhyi",
+                   "url":  "https://anywebsitebuilder.app"
+               },
+    "homepage":  "https://anywebsitebuilder.app/connect",
+    "repository":  "https://github.com/ghostoman/any-website-builder-plugin",
+    "license":  "MIT",
+    "keywords":  [
+                     "website",
+                     "website builder",
+                     "landing page",
+                     "portfolio",
+                     "online store",
+                     "web design",
+                     "mcp"
+                 ],
+    "icon":  ".claude-plugin/icon.png",
+    "privacyPolicyUrl":  "https://anywebsitebuilder.app/privacy"
 }
